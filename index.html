@@ -463,7 +463,7 @@ section { padding: 6rem 2rem; }
 }
 .btn-blog-all:hover { background: var(--navy); color: var(--white); }
 
-/* ── CONTACT ── */
+  /* ── CONTACT ── */
 .contact-wrap {
   display: grid; grid-template-columns: 1fr 1.4fr; gap: 4rem; align-items: start;
 }
@@ -994,7 +994,64 @@ footer {
     </div>
   </div>
 </section>
+<!-- ===== SECTION AVIS GOOGLE ===== -->
+<style>
+  .avis-nerea { background: #fff; padding: 80px 20px; text-align: center; }
+  .avis-nerea h2 { font-family: 'Cormorant Garamond', Georgia, serif; color: var(--navy, #1a2744); font-size: 2.4rem; font-weight: 500; margin: 0 0 8px; }
+  .avis-nerea .sous-titre { font-family: 'Jost', sans-serif; color: var(--gold, #b49a6a); letter-spacing: 2px; text-transform: uppercase; font-size: .8rem; }
+  .avis-nerea .grille { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; max-width: 960px; margin: 40px auto; }
+  @media (max-width: 720px) { .avis-nerea .grille { grid-template-columns: 1fr; } }
+  .avis-nerea .carte { background: var(--cream, #faf8f4); border-radius: 4px; padding: 28px; border-top: 3px solid var(--gold, #b49a6a); text-align: left; display: flex; flex-direction: column; }
+  .avis-nerea .etoiles { color: var(--gold, #b49a6a); font-size: 1.1rem; letter-spacing: 2px; margin: 0 0 12px; }
+  .avis-nerea .etoiles .vide { color: #ddd; }
+  .avis-nerea .texte { font-family: 'Jost', sans-serif; color: var(--navy, #1a2744); line-height: 1.65; font-size: .95rem; flex: 1; margin: 0 0 16px; }
+  .avis-nerea .auteur { font-family: 'Jost', sans-serif; font-size: .85rem; color: #888; margin: 0; }
+  .avis-nerea .auteur strong { color: var(--navy, #1a2744); font-weight: 500; }
+  .avis-nerea .boutons { margin-top: 12px; }
+  .avis-nerea .btn { font-family: 'Jost', sans-serif; display: inline-block; padding: 12px 28px; text-decoration: none; margin: 8px; font-size: .9rem; }
+  .avis-nerea .btn-plein { background: var(--navy, #1a2744); color: var(--cream, #faf8f4); }
+  .avis-nerea .btn-lien { color: var(--navy, #1a2744); border: 1px solid var(--gold, #b49a6a); }
+  .avis-nerea .mention { font-family: 'Jost', sans-serif; font-size: .75rem; color: #999; margin-top: 24px; }
+</style>
 
+<section class="avis-nerea" id="avis">
+  <p class="sous-titre">Avis Google</p>
+  <h2>Ils nous font confiance</h2>
+
+  <div class="grille">
+    <div class="carte">
+      <p class="etoiles">★★★★★</p>
+      <p class="texte">« Je suis propriétaire d'une maison sur l'Île de Ré et Anne-Sophie en assure l'intendance. C'est un vrai confort de pouvoir compter sur quelqu'un de confiance, qui connaît la maison, en prend soin et veille à ce que tout soit parfaitement suivi. J'apprécie particulièrement son sérieux, sa disponibilité, son attention aux détails et sa façon de gérer les choses avec beaucoup de soin et de discrétion. Savoir que ma maison est entre de bonnes mains, même lorsque je suis loin, est très précieux. Je recommande Maison Néréa sans hésitation. »</p>
+      <p class="auteur"><strong>Marie D.</strong> · Propriétaire · décembre 2026</p>
+    </div>
+
+    <div class="carte">
+      <p class="etoiles">★★★★★</p>
+      <p class="texte">« Everything about our stay on the Île de Ré was perfect. From our very first email, Anne-Sophie made the booking easy, and the rental agreement was clear and straightforward. She gave us such a warm welcome when we arrived at the beautiful house that we felt at home straight away. Whenever we had a question during our stay, Anne-Sophie was there to help. On our last day, her farewell was just as warm as her welcome. We've rarely felt so well looked after on holiday. We'd book with her again in a heartbeat. Thank you, Anne-Sophie! »</p>
+      <p class="auteur"><strong>Judith K.</strong> · Voyageuse · séjour en août</p>
+    </div>
+
+    <div class="carte">
+      <p class="etoiles">★★★★★</p>
+      <p class="texte">« Lieu très confortable et très bien situé, à 2 pas de la mer et à proximité des commerces. Nous avons passé un excellent séjour »</p>
+      <p class="auteur"><strong>David B.</strong> · Voyageur · séjour en novembre</p>
+    </div>
+
+    <div class="carte">
+      <p class="etoiles">★★★★<span class="vide">★</span></p>
+      <p class="texte">« Agréablement surpris de l'efficacité […]. Malgré mes exigences, je n'ai noté aucun point faible. […] Donc je recommande vivement pour ceux qui choisissent la tranquillité. »</p>
+      <p class="auteur"><strong>Jean J.</strong> · Propriétaire · décembre 2026</p>
+    </div>
+  </div>
+
+  <div class="boutons">
+    <a class="btn btn-plein" href="https://g.page/r/CT6sDguY_SIeEBM" target="_blank" rel="noopener">Voir tous nos avis sur Google</a>
+    <a class="btn btn-lien" href="https://g.page/r/CT6sDguY_SIeEBM/review" target="_blank" rel="noopener">Laisser un avis</a>
+  </div>
+
+  <p class="mention">Avis publiés par nos clients sur notre fiche Google, reproduits sans modification (certains sont abrégés).</p>
+</section>
+<!-- ===== FIN SECTION AVIS ===== -->
 <!-- ── CONTACT ── -->
 <section id="contact" class="section-alt">
   <div class="container">
